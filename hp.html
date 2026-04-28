@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>ChronoLux Watches</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>⌚ ChronoLux</h1>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#products">Watches</a>
+    <a href="#cart">Cart 🛒</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Luxury Timepieces</h2>
+  <p>Style. Precision. Perfection.</p>
+</section>
+
+<section id="products" class="products">
+  <h2>Our Collection</h2>
+  <div class="product-grid">
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1524592094714-0f0654e20314" />
+      <h3>Classic Silver</h3>
+      <p>$120</p>
+      <button onclick="addToCart('Classic Silver',120)">Add to Cart</button>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1518546305927-5a555bb7020d" />
+      <h3>Golden Elite</h3>
+      <p>$220</p>
+      <button onclick="addToCart('Golden Elite',220)">Add to Cart</button>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1508057198894-247b23fe5ade" />
+      <h3>Black Chrono</h3>
+      <p>$180</p>
+      <button onclick="addToCart('Black Chrono',180)">Add to Cart</button>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30" />
+      <h3>Smart Watch X</h3>
+      <p>$250</p>
+      <button onclick="addToCart('Smart Watch X',250)">Add to Cart</button>
+    </div>
+
+  </div>
+</section>
+
+<section id="cart" class="cart">
+  <h2>Your Cart</h2>
+  <ul id="cart-items"></ul>
+  <h3 id="total">Total: $0</h3>
+</section>
+
+<footer>
+  <p>© 2026 ChronoLux Watches</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
